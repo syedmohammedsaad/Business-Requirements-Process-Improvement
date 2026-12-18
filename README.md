@@ -23,7 +23,6 @@ Define a standard order-intake process with mandatory-field validation, clear ow
 
 **Suggested GitHub topics:** `business-analysis`, `business-requirements`, `brd`, `requirements-gathering`, `stakeholder-analysis`, `process-improvement`, `process-mapping`, `gap-analysis`, `user-stories`, `acceptance-criteria`, `business-analyst`, `documentation`
 
-## 
 ## BA approach
 1. Define the problem, scope and assumptions.
 2. Identify stakeholders and plan elicitation.

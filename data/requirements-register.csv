@@ -1,0 +1,8 @@
+requirement_id,requirement,priority,category,acceptance_reference,status
+BR-01,Standard order intake fields,Must,Functional,US-01,Proposed
+BR-02,Mandatory field validation,Must,Functional,US-01,Proposed
+BR-03,Unique order reference,Must,Functional,US-01,Proposed
+BR-04,Visible status owner and timestamp,Must,Functional,US-02,Proposed
+BR-05,Exception routing with reason and owner,Must,Functional,US-03,Proposed
+BR-06,Operational summary report,Should,Reporting,US-04,Proposed
+BR-07,Auditable status history,Should,Control,US-02,Proposed

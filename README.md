@@ -17,12 +17,6 @@ Define a standard order-intake process with mandatory-field validation, clear ow
 - [User Stories and Acceptance Criteria](docs/user-stories.md)
 - [Requirements Register](data/requirements-register.csv)
 
-## Business Analyst project metadata
-
-**Short description:** Business Analyst case study covering BRD, stakeholder analysis, As-Is/To-Be process mapping, gap analysis, prioritised requirements, user stories and acceptance criteria.
-
-**Suggested GitHub topics:** `business-analysis`, `business-requirements`, `brd`, `requirements-gathering`, `stakeholder-analysis`, `process-improvement`, `process-mapping`, `gap-analysis`, `user-stories`, `acceptance-criteria`, `business-analyst`, `documentation`
-
 ## BA approach
 1. Define the problem, scope and assumptions.
 2. Identify stakeholders and plan elicitation.
